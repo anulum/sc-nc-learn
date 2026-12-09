@@ -20,6 +20,7 @@ SC-NC-LEARN — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/sc-nc-learn)](https://api.reuse.software/info/github.com/anulum/sc-nc-learn)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17635/badge)](https://www.bestpractices.dev/projects/17635)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24987830.svg)](https://doi.org/10.5281/zenodo.24987830)
 
 SC-NC Learn is being built as the training layer split out of SC-NeuroCore, for spiking networks that run on neuromorphic hardware: training recipes, quantised weights, plasticity traces, conversion from other networks, and the spiking artefact contract that carries a trained network onward. It is distinct from Circuit Learning, which studies circuit design processes. It imports SC-NC Core, SC-NC Catalogue, SC-NC Engine, SC-NC Data and SC-NC Compiler. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed trainer, quantiser, plasticity recorder or qualified record schema.
 
@@ -81,7 +82,7 @@ Every future record will carry its source and environment digests, its numeric f
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or benchmark result.
 
 ## Licence
