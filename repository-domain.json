@@ -14,10 +14,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "SC-NC-LEARN",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "d703462a1fb8966135c4a7830bc5caddf04f64828d3b5a77ef957c9eed9873da",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "76c15f4e2cc6e036fbced088f86761168fea004d429f37fb9cfafe87ad5d4e2b",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",
