@@ -31,6 +31,7 @@ SC-NC Learn is part of the **SC Neuromorphic Computing Systems** group (SC-NEURO
 </p>
 
 **What does not exist yet:**
+
 - any code moved from SC-NeuroCore;
 - a registered runtime record schema;
 - an installed trainer, quantiser or plasticity recorder.
@@ -56,12 +57,14 @@ SC-NC Learn is part of the **SC Neuromorphic Computing Systems** group (SC-NEURO
 **Code planned to move here from SC-NeuroCore,** package by package, when SC-NeuroCore's split import gate allows it: `learning`, `training`, `conversion`, `qat`, `nas`, `online_learning`, `continual`, `contrastive`, `distillation`, `few_shot`, `homeostasis`, `meta_plasticity`, `transfer`, `digital_twin`, `federated`, `privacy` and `spike_norm`.
 
 **Explicit non-claims and operating boundaries:**
+
 - No model has been trained, quantised or deployed by this foundation.
 - A training recipe describes how a network was trained; it is not a claim about the network's accuracy beyond its evaluation.
 
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -82,6 +85,7 @@ Every future record will carry its source and environment digests, its numeric f
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or benchmark result.
 
@@ -115,6 +119,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine
