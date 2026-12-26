@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SC-NC-LEARN"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/sc-nc-learn"
-LOCK_SHA256 = "8a855509efdd846c8a356b46ff840717f1d99e352e9d0578cfa63ed5855b3e29"
+LOCK_SHA256 = "c58aa25fce91d65ec93d02ab21efbc5db0cd37b93c1b9d62a578c7b0c7454931"
 MAX_INPUT_BYTES = 1_048_576
 #: The three record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
